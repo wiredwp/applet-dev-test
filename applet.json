@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "id": "@wiredwp/applet-dev-test",
+  "version": "0.1.0",
+  "runtime": "portable",
+  "portable": {
+    "profile": "portable-wasm-v1",
+    "methodsEntry": "dist/methods.wasm"
+  },
+  "name": "Applet Dev Test",
+  "author": "WiredWP",
+  "icon": "Box",
+  "color": "#06b6d4",
+  "category": "Misc",
+  "description": "A small example Applet for trying out installs from a Git repository.",
+  "maturity": "alpha",
+  "resourceTypes": [
+    "applet_dev_test_item"
+  ],
+  "folderTemplate": "rightplace/applet-dev-test/{slug}",
+  "scopes": [
+    "resources:read"
+  ],
+  "categories": [
+    {
+      "id": "general",
+      "label": "General"
+    }
+  ],
+  "methods": [
+    {
+      "name": "@wiredwp/applet-dev-test.hello",
+      "category": "general",
+      "permission": "resources:read",
+      "defaultEnabled": true,
+      "description": "Returns a greeting from the applet's Rust methods module.",
+      "handler": "backend",
+      "scope": "global",
+      "paramsSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "returnsSchema": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "appletId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "message",
+          "appletId"
+        ],
+        "additionalProperties": false
+      },
+      "tags": [
+        "kind:getter",
+        "safety:read-only"
+      ]
+    },
+    {
+      "name": "@wiredwp/applet-dev-test.countItems",
+      "category": "general",
+      "permission": "resources:read",
+      "defaultEnabled": true,
+      "description": "Counts the Applet Dev Test items in your projects (needs permission to read resources).",
+      "handler": "backend",
+      "scope": "global",
+      "paramsSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "returnsSchema": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "count"
+        ],
+        "additionalProperties": false
+      },
+      "tags": [
+        "kind:getter",
+        "safety:read-only"
+      ]
+    }
+  ],
+  "events": {
+    "publishes": [],
+    "subscribes": []
+  },
+  "frontend": {
+    "entry": "dist/index.js",
+    "mount": "mount"
+  },
+  "tools": [
+    "@wiredwp/applet-dev-test.hello",
+    "@wiredwp/applet-dev-test.countItems"
+  ],
+  "package": {
+    "sdkVersion": "^0.1.0",
+    "minHostVersion": "1.0.0-rc.18"
+  }
+}
