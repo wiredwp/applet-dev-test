@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "id": "@wiredwp/applet-dev-test",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "runtime": "portable",
   "portable": {
     "profile": "portable-wasm-v1",

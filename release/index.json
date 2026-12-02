@@ -2,7 +2,7 @@
   "schema": 1,
   "appletId": "@wiredwp/applet-dev-test",
   "packageId": "wiredwp.applet-dev-test",
-  "current": "0.1.1",
+  "current": "0.1.2",
   "versions": {
     "0.1.0": {
       "file": "0.1.0/wiredwp.applet-dev-test-0.1.0.rpbundle.zip",
@@ -15,6 +15,13 @@
       "file": "0.1.1/wiredwp.applet-dev-test-0.1.1.rpbundle.zip",
       "sha256": "f56ee9b9ad82b19f42d49bc50a04b73c359671354aff0b3da4563923d7107db8",
       "size": 51029,
+      "minHostVersion": "1.0.0-rc.18",
+      "signed": true
+    },
+    "0.1.2": {
+      "file": "0.1.2/wiredwp.applet-dev-test-0.1.2.rpbundle.zip",
+      "sha256": "d5788fa91784a21b35e48e3233e7bfad3c2c4eba4fd059d9d93d573646977a83",
+      "size": 51031,
       "minHostVersion": "1.0.0-rc.18",
       "signed": true
     }
