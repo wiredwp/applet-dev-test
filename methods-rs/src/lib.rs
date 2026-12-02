@@ -23,7 +23,7 @@ fn hello(ctx: &Ctx, _: Value) -> Result<Value, MethodError> {
 /// permission the Applet declares in `applet.json`.
 fn count_items(ctx: &Ctx, _: Value) -> Result<Value, MethodError> {
     let rows = ctx
-        .op("resources.listByType", json!({ "resourceType": "applet_dev_test_item" }))
+        .op("resources.listByType", json!({ "resourceType": "wiredwp.applet-dev-test.item" }))
         .map_err(|error| MethodError::coded(error.code, error.message))?;
     let count = rows.as_array().map(|items| items.len()).unwrap_or(0);
     Ok(json!({ "count": count }))

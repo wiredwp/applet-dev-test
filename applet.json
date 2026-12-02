@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "id": "@wiredwp/applet-dev-test",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "runtime": "portable",
   "portable": {
     "profile": "portable-wasm-v1",
@@ -15,7 +15,7 @@
   "description": "A small example Applet for trying out installs from a Git repository.",
   "maturity": "alpha",
   "resourceTypes": [
-    "applet_dev_test_item"
+    "wiredwp.applet-dev-test.item"
   ],
   "folderTemplate": "rightplace/applet-dev-test/{slug}",
   "scopes": [
